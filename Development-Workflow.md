@@ -1,31 +1,45 @@
-# Motivation
+### Motivation
 
-This documentation defines the simple workflow that helps the developers could easily contribute to casper-dashboard repository. We encourage our teams to follow them to ensure our projects:
+This document defines the simple workflow that helps the developers could easily contribute to Casperdash repositories. We encourage our teams to follow them to ensure our projects:
 
-* are easy to understand and quickly adapt
+* be easy to understand the workflow and quickly adapt
 * have a common sense of thinking 
 * be less meeting/discussion and more things to be done
 
 
-0. Create issue
+### 1. Create an issue
 
-1. Milestone (https://github.com/djhahe/casper-dashboard/milestones)
+You can create the new issues here (https://github.com/CasperDash/casperdash-client/issues). There are two types of issues
 
-Every week, the developer team will have a meeting with product owner and defines our goals and breaks down the tasks. We will release the new features, bug fixes and improvement in each milestone. 
+* Feature: suggest an idea/feature for this project
 
-2. Project (https://github.com/djhahe/casper-dashboard/projects/2)
+* Bug: create a report to help us improve
 
-Each members will go to the projects and assign the tasks to themself. We have the Kanban board with four columns:
+### 2. Milestone (https://github.com/djhahe/casper-dashboard/milestones)
+
+Every week, the developer team will have a meeting with the product owner and pick up the issues to work on them. We will release the new features, bug fixes, and improvements in each milestone. 
+
+### 3. Project (https://github.com/orgs/CasperDash/projects/1)
+
+You can follow the issue status in our project. There are the following statuses:
 
 * TODO: when the task is newly added or reopened
 * In progress: when the developer starts doing the task
-* Review in progress: when the developer creates the pull request 
-* Reviewer approved: when the reviewer approves the pull request
+* In Review: when the developer creates the pull request (PR) and waiting for the reviewer to approve the PR
+* RFT: once the PR is approved and automatically deploys to testnet env. 
 * Done: when product owner/tester close the ticket
 
-3. Git-flow
+### 4. Git-flow
 
-4. Q&A
+To standardize the git branch naming, we follow the git-flow branching model (https://github.com/nvie/gitflow).
+
+|branch|description|
+|------|------------|
+|master|Branch name for production releases |
+|develop|Branch name for "next release" development|
+|feature/*|Feature branches|
+|release/*|Releases branches|
+|hotfix/*|Hotfix branches|
 
 
 
