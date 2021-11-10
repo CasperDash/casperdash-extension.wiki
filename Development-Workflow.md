@@ -6,21 +6,21 @@ This document defines the simple workflow that helps the developers could easily
 * have a common sense of thinking 
 * be less meeting/discussion and more things to be done
 
-Following our roadmap here (https://github.com/CasperDash/roadmap)
+Following our roadmap [here](https://github.com/CasperDash/roadmap)
 
 ### 1. Create an issue
 
-You can create the new issues here (https://github.com/CasperDash/casperdash-client/issues). There are two types of issues
+You can create the new issues [here](https://github.com/CasperDash/casperdash-client/issues). There are two types of issues
 
 * Feature: suggest an idea/feature for this project
 
 * Bug: create a report to help us improve
 
-### 2. Milestone (https://github.com/djhahe/casper-dashboard/milestones)
+### 2. [Milestone](https://github.com/djhahe/casper-dashboard/milestones)
 
 Every week, the developer team will have a meeting with the product owner and pick up the issues to work on them. We will release the new features, bug fixes, and improvements in each milestone. 
 
-### 3. Project (https://github.com/orgs/CasperDash/projects/1)
+### 3. [Project](https://github.com/orgs/CasperDash/projects/1)
 
 You can follow the issue status in our project. There are the following statuses:
 
