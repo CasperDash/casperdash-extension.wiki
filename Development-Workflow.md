@@ -6,6 +6,7 @@ This document defines the simple workflow that helps the developers could easily
 * have a common sense of thinking 
 * be less meeting/discussion and more things to be done
 
+Following our roadmap here (https://github.com/CasperDash/roadmap)
 
 ### 1. Create an issue
 
