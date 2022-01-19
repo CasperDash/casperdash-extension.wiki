@@ -1,6 +1,6 @@
 ### Motivation
 
-This document defines the simple workflow that helps the developers could easily contribute to Casperdash repositories. We encourage our teams to follow them to ensure our projects:
+This document defines the simple workflow that helps the developers could easily contribute to Casperdash repositories. We encourage our teams/contributors to follow them to ensure our projects:
 
 * be easy to understand the workflow and quickly adapt
 * have a common sense of thinking 
@@ -41,6 +41,16 @@ To standardize the git branch naming, we follow the git-flow branching model (ht
 |feature/*|Feature branches|
 |release/*|Releases branches|
 |hotfix/*|Hotfix branches|
+
+### 5.Contributing 
+We alway welcome for any contributions or feedbacks
+Workflow for bug fixes:
+
+* Check open issues and pull requests to make sure no duplicated topic
+* Fork the repository
+* Do your changes on your fork
+* You need to cover or update relevant test cases
+* Create a pull request, add fill the PR template
 
 
 
